@@ -1,0 +1,508 @@
+year	category	name	engine	cv	kmh	reference
+1947	Race	125 C	V12			@125c
+1947	Race	125 S	V12	118	210	125-s
+1947	Race	159 S	V12	125	180	159-s
+1947	Race	159 Spyder Corsa	V12			@rosso
+1947	Race	166 Spyder Corsa	V12			@rosso
+1948	F1	125 F1	V12		260	125-f1
+1948	Race	166 F2	V12		240	166-f2
+1948	Race	166 MM Barchetta	V12	140	220	@166
+1948	Race	166 MM Zagato Panoramica	V12			@rosso
+1948	Race	166 S	V12			166-s
+1948	Road	166 Inter	V12	90	170	166-inter
+1949	Race	166 FL	V12			166-fl
+1950	F1	275 F1	V12		280	275-f1
+1950	F1	340 F1	V12	350	320	340-f1
+1950	F1	375 F1	V12	350	320	375-f1
+1950	Race	166 MM Spider Zagato	V12			@rosso
+1950	Race	195 S	V12	170	200	195-s
+1950	Race	212 MM	V12			@rosso
+1950	Race	275 S	V12	270	240	275-s
+1950	Road	195 Inter	V12	130	200	195-inter
+1950	Road	340 America	V12	220	240	340-america
+1951	F1	212 F1	V12			212-f1
+1951	Race	212 Export	V12		220	212-export
+1951	Race	212 Export Touring	V12	165		+212-export-touring
+1951	Race	212 Export Vignale	V12	150		+212-export-vignale
+1951	Road	212 Inter	V12	150		212-inter
+1951	Road	212 Inter Ghia	V12			@rosso
+1951	Road	212 Inter Vignale	V12			@rosso
+1952	F1	500 F2	Inline-4	180	250	+500-f2-1952
+1952	Race	166 MM Coupé Zagato	V12			@rosso
+1952	Race	225 Export	V12			@rosso
+1952	Race	225 S	V12	210		225-s
+1952	Race	250 MM	V12	240	250	250-mm
+1952	Race	250 S	V12	230		250-s
+1952	Race	340 Mexico	V12	280	280	+340-mexico
+1952	Race	375 Indianapolis	V12		330	375-indianapolis
+1952	Road	225 Europa Vignale Coupé	V12			@rosso
+1952	Road	225 Inter	V12			225-inter
+1952	Road	342 America	V12	200		342-america
+1952	Road	342 America Cabriolet	V12			@rosso
+1953	Race	166 MM Series II Berlinetta	V12			@rosso
+1953	Race	166 MM Series II Spyder	V12			@rosso
+1953	Race	250 MM Vignale Spyder	V12			@rosso
+1953	Race	340 MM	V12	280	282	340-mm
+1953	Race	375 MM	V12	340	289	375-mm
+1953	Race	375 MM Pinin Farina Spider	V12			@rosso
+1953	Race	500 Mondial	Inline-4			500-mondial
+1953	Race	553 F2	Inline-4	180		553-f2
+1953	Race	625 TF	Inline-4	220	240	625-tf
+1953	Race	735 S	Inline-4	225		735-s
+1953	Race	Ferrari-Abarth 166 MM/53	V12	160	230	ferrari-abarth-166-mm-53
+1953	Road	250 Europa	V12			250-europa
+1953	Road	375 America	V12	300	250	375-america
+1953	Road	375 MM Ghia Coupé	V12			@rosso
+1954	F1	553 F1	Inline-4	260	280	553
+1954	F1	625 F1	Inline-4		270	625-f1
+1954	Race	250 Monza	V12	240		250-monza
+1954	Race	375 Plus	V12	330	280	375-plus
+1954	Race	750 Monza	Inline-4	260		750-monza
+1954	Road	250 Europa GT	V12	220		250-europa-gt
+1954	Road	375 MM Ingrid Bergman	V12			375-mm-ingrid-bergman
+1954	Road	375 Plus Pinin Farina Cabriolet	V12			@rosso
+1955	F1	555 F1 Supersqualo	Inline-4	250	280	+555-super-squalo
+1955	Race	250 GT Europa Competizione	V12			@rosso
+1955	Race	376 S	Inline-6	280		376-s
+1955	Race	410 S	V12			410-s
+1955	Race	500 Mondial Series II	Inline-4			@rosso
+1955	Race	735 LM	Inline-6	330		735-lm
+1955	Race	857 S	Inline-4	280		857-s
+1955	Road	250 GT Coupé Boano	V12	240		250-gt-coupe-boano
+1955	Road	410 Superamerica	V12			410-superamerica
+1956	F1	Lancia-Ferrari D50	V8		290	lancia-d50
+1956	Race	250 GT TdF Zagato	V12			@rosso
+1956	Race	290 MM	V12	320	280	290-mm
+1956	Race	500 TR	Inline-4		245	500-tr
+1956	Race	625 LM	Inline-4	220		625-lm
+1956	Race	625 TR	Inline-4			@rosso
+1956	Race	860 Monza	Inline-4	280		860-monza
+1956	Road	250 GT Berlinetta Tour de France	V12			250-gt-tour-de-france
+1956	Road	250 GT Cabriolet Boano	V12			@rosso
+1956	Road	250 GT Coupé Speciale	V12	240		250-gt-coupe-speciale
+1956	Road	410 Superamerica Ghia	V12			@rosso
+1957	F1	801 F1	V8			801-f1
+1957	Race	250 Testa Rossa	V12	300	270	250-testa-rossa
+1957	Race	290 S	V12	330		290-s
+1957	Race	315 S	V12	360	290	315-s
+1957	Race	335 S	V12	400	300	335-s
+1957	Race	500 TRC	Inline-4			500-trc
+1957	Race	Dino 156 F2	V6	180		dino-156-f2
+1957	Road	250 GT Cabriolet Pinin Farina	V12		220	250-gt-cabriolet-pinin-farina
+1957	Road	250 GT California Spider LWB	V12	240	252	$250-road-sports
+1957	Road	250 GT Coupé Ellena	V12	240		250-gt-coupe-boano
+1957	Road	410 Superamerica Series II	V12			@rosso
+1958	F1	246 F1	V6	280	280	246-f1
+1958	Race	250 TR 58	V12			@rosso
+1958	Race	326 MI	V6	330		326-mi
+1958	Race	412 MI	V12	447		412-mi
+1958	Race	412 S	V12	432		412-s
+1958	Race	Dino 196 S	V6	195		dino-196-s
+1958	Race	Dino 296 S	V6	300		dino-296-s
+1958	Road	250 GT Coupé Pinin Farina	V12	240		250-gt-coupe-pinin-farina
+1959	F1	256 F1	V6	295	280	256-f1
+1959	Race	250 TR 59	V12			@rosso
+1959	Road	250 GT Berlinetta SWB	V12	280	268	$250-road-sports
+1959	Road	250 GT Cabriolet Series II	V12			@rosso
+1959	Road	250 GT/E 2+2	V12	240	230	$250-road-sports
+1959	Road	400 Superamerica	V12	340		400-superamerica
+1959	Road	400 Superamerica Cabriolet	V12			@rosso
+1959	Road	410 Superamerica Series III	V12			@rosso
+1960	F1	246 P	V6			246-p
+1960	Race	156 F2	V6			156-f2
+1960	Race	250 TR 60	V12			@rosso
+1960	Race	250 TRI 60	V12			@rosso
+1960	Race	Dino 246 S	V6	250		dino-246-s
+1960	Road	250 GT California Spider SWB	V12			@california
+1961	F1	156 F1	V6	185	260	156-f1
+1961	Race	246 SP	V6	270		246-sp
+1961	Race	250 TRI 61	V12			@rosso
+1962	Race	196 SP	V6	210		196-sp
+1962	Race	248 SP	V8	250		248-sp
+1962	Race	250 GT SWB Breadvan	V12			250-gt-swb-breadvan
+1962	Race	268 SP	V8	265		268-sp
+1962	Race	286 SP	V6	260		286-sp
+1962	Race	330 GTO	V12			250-gto
+1962	Race	330 TRI/LM	V12	390		330-tri-lm
+1962	Road	250 GT Lusso	V12	240	240	$250-road-sports
+1962	Road	250 GTO	V12	300	280	$250-road-sports
+1963	Race	250 LM	V12	320	287	250-lm
+1963	Race	250 P	V12	310	290	250p
+1963	Race	330 LM Berlinetta	V12			330-lm-berlinetta
+1963	Road	250 GT 2+2 Polizia	V12			@rosso
+1963	Road	330 America	V12	300	250	330-america
+1964	F1	158 F1	V8	210		158
+1964	F1	512 F1 (1512)	Flat-12	220		512-f1-1512
+1964	Race	250 GTO/64	V12			250-gto-64
+1964	Race	275 GTB/C Speciale	V12			@rosso
+1964	Race	275 P	V12	320		+275-p
+1964	Race	330 P	V12	370		+330-p
+1964	Road	275 GTB	V12	280	260	+275-gtb
+1964	Road	275 GTS	V12	260	240	+275-gts
+1964	Road	330 GT 2+2	V12	300		330-gt-2-2
+1964	Road	500 Superfast	V12	400	280	500-superfast
+1965	Race	275 GTB Competizione	V12			275-gtb-competizione
+1965	Race	275 P2	V12	350		+275-p2
+1965	Race	330 P2	V12	410		+330-p2
+1965	Race	365 P2	V12	380		+365-p2
+1965	Race	Dino 166 P	V6	175		dino-166-p
+1965	Race	Dino 206 SP	V6	218		dino-206-sp
+1965	Road	250 LM Stradale	V12			@rosso
+1965	Road	330 GT 2+2 Series II	V12			@rosso
+1965	Road	Dino Berlinetta Speciale	V6			dino-berlinetta-speciale
+1966	F1	246 F1-66	V6			246-f1-66
+1966	F1	312 F1	V12			312
+1966	Race	275 GTB/C	V12			@rosso
+1966	Race	330 P3	V12	420	310	330p3
+1966	Race	Dino 206 S	V6	220		dino-206-s
+1966	Road	275 GTB/4	V12	300	268	+275-gtb-4
+1966	Road	330 GTC	V12	300		330-gtc-330-gts
+1966	Road	330 GTC Speciale	V12			@rosso
+1966	Road	330 GTS	V12	300	242	@330gts
+1966	Road	365 California	V12	320	245	+365-california
+1966	Road	365 P Berlinetta Speciale	V12	380	245	365-p-berlinetta-speciale
+1966	Road	Dino Berlinetta GT	V6			dino-berlinetta-gt
+1967	F1	312 F1-67	V12	410		+312-f1-1967
+1967	Race	330 P3/4	V12			@rosso
+1967	Race	330 P4	V12	450	320	330p4
+1967	Race	350 Can-Am	V12			@rosso
+1967	Race	412 P	V12	420		412-p
+1967	Race	Dino 166 F2	V6	220		dino-166-f2
+1967	Road	275 GTS/4 NART Spider	V12			@rosso
+1967	Road	330 GT 2+2 Shooting Brake	V12			@rosso
+1967	Road	365 GT 2+2	V12	320		365-gt-2-2
+1967	Road	Dino 206 GT	V6	180	235	$dino-206-246
+1967	Road	Dino Berlinetta Competizione	V6			dino-berlinetta-competizione
+1968	F1	312 F1-68	V12	410		+312-f1-1968
+1968	Race	312 P	V12	450		312-p
+1968	Race	612 P	V12		300	612p
+1968	Race	Dino 246 Tasmania	V6			dino-246-tasmania
+1968	Road	250 P5 Berlinetta Speciale	V12			250-p5-berlinetta-speciale
+1968	Road	365 GTB/4 Daytona	V12	352	280	$v12-two-seaters
+1968	Road	365 GTC	V12	320	245	+365-gtc
+1968	Road	P6	V12			p6
+1969	F1	312 F1-69	V12	435		+312-f1-1969
+1969	Race	212 E Montagna	Flat-12			212-e-montagna
+1969	Race	512 S	V12	550		512
+1969	Race	Sigma Grand Prix	V12			sigma
+1969	Road	365 GT 2+2 NART Spyder Grintosa	V12			365-gt-2-2-nart-spyder
+1969	Road	365 GTS	V12	320	245	+365-gts
+1969	Road	512 S Berlinetta Speciale	V12			512-s-berlinetta-speciale
+1969	Road	Dino 246 GT	V6	195	235	$dino-206-246
+1970	F1	312 B	Flat-12	460		312b
+1970	Race	512 M	V12	610		512
+1970	Race	712 P	V12			712p
+1970	Road	Modulo	V12			modulo
+1971	F1	312 B2	Flat-12			312-b2
+1971	Race	312 PB	Flat-12		320	312-pb
+1971	Road	3Z Spider	V12			3z-spider
+1971	Road	365 GTB/4 Michelotti NART Spider	V12			365-gtb-4-michelotti-nart-spider
+1971	Road	365 GTC/4	V12	340	260	@365gtc
+1971	Road	365 GTS/4 Daytona Spider	V12	352	280	$v12-two-seaters
+1972	Race	365 GTB/4 Daytona Competizione	V12		290	365-gtb-4-daytona-competizione
+1972	Road	365 GT4 2+2	V12	340		365-gt4-2-2
+1972	Road	Dino 246 GTS	V6	195	235	$dino-206-246
+1973	F1	312 B3	Flat-12	495		+312-b3
+1973	Road	365 GT4 BB	Flat-12	360	300	$v12-two-seaters
+1973	Road	Dino 308 GT4	V8	255	255	gt4
+1974	F1	312 B3-74	Flat-12			@rosso
+1975	F1	312 T	Flat-12	500	330	+312-t
+1975	Road	308 GTB	V8	255	252	$308-to-f355
+1975	Road	365 GTB/4 Shooting Brake	V12			365-gtb-4-shooting-brake
+1975	Road	Dino 208 GT4	V8	170	220	208-gt4
+1976	F1	312 T2	Flat-12	500		+312-t2
+1976	Road	400 Automatic	V12	340	240	+400-automatic
+1976	Road	400 GT	V12	340	240	+400-gt
+1976	Road	400 Shooting Brake	V12			@rosso
+1976	Road	512 BB	Flat-12	360	302	$v12-two-seaters
+1977	F1	312 T2B	Flat-12			@rosso
+1977	Road	308 GTB Millechiodi	V8			@rosso
+1977	Road	308 GTS	V8	255	252	$308-to-f355
+1978	F1	312 T3	Flat-12			312-t3
+1978	Race	308 GTB Group 4 Michelotto	V8			$308-to-f355
+1979	F1	312 T4	Flat-12	520		+312-t4
+1979	Race	512 BB LM	Flat-12			512-bb-lm
+1979	Road	400 GTi	V12	310	240	400-gt-i
+1979	Road	400i Automatic	V12	310		400-gt-i
+1980	F1	312 T5	Flat-12	510		+312-t5
+1980	Road	208 GTB	V8	155	215	$308-to-f355
+1980	Road	208 GTS	V8	155	215	$308-to-f355
+1980	Road	308 GTBi	V8	214	240	$308-to-f355
+1980	Road	308 GTSi	V8	214	240	$308-to-f355
+1980	Road	Mondial 8	V8	214	230	+mondial-8
+1980	Road	Pinin	Flat-12			pinin
+1981	F1	126 C	V6 turbo	560		+126-c
+1981	Race	308 GTB Carma FF	V8			@rosso
+1981	Road	512 BBi	Flat-12	340	280	$v12-two-seaters
+1982	F1	126 C2	V6 turbo	585		+126-c2
+1982	Road	208 GTB Turbo	V8	220	242	$308-to-f355
+1982	Road	308 GTB Quattrovalvole	V8	240	255	$308-to-f355
+1982	Road	308 GTS Quattrovalvole	V8	240	255	$308-to-f355
+1982	Road	Mondial Quattrovalvole	V8	240	241	+mondial-quattrovalvole
+1983	F1	126 C2B	V6 turbo	585		+126-c2b
+1983	F1	126 C3	V6 turbo	600		+126-c3
+1983	Road	208 GTS Turbo	V8	220	242	$308-to-f355
+1983	Road	400i Meera S	V12			@rosso
+1983	Road	Mondial Quattrovalvole Cabriolet	V8	240		mondial-qv-quattrovalvole
+1984	F1	126 C4	V6 turbo	650		+126-c4
+1984	Race	288 GTO Evoluzione	V8			288-gto-evoluzione
+1984	Race	308 GT/M	V8			@made
+1984	Road	288 GTO	V8	400	305	$288-gto-to-laferrari
+1984	Road	Testarossa	Flat-12	390	290	@testarossa
+1985	F1	156/85	V6 turbo		330	156-85
+1985	Road	328 GTB	V8	270	263	$308-to-f355
+1985	Road	328 GTS	V8	270	263	$308-to-f355
+1985	Road	412	V12	340	250	@412
+1985	Road	412 Automatic	V12	340		@made
+1985	Road	Mondial 3.2	V8	270	253	+mondial-3-2
+1985	Road	Mondial 3.2 Cabriolet	V8	270		mondial-3-2
+1986	F1	F1/86	V6 turbo	850	330	+f1-86
+1986	Race	637 (IndyCar)	V8			637
+1986	Road	GTB Turbo	V8	254	253	gtb-turbo
+1986	Road	GTS Turbo	V8	254	253	$308-to-f355
+1986	Road	Testarossa Spider	Flat-12			testarossa-spider
+1987	F1	F1/87	V6 turbo	880		+f1-87
+1987	Race	Mondial PPG Pace Car	V8			@ppg
+1987	Road	408 4RM	V8	300		408-4rm
+1987	Road	F40	V8	478	324	$f40
+1988	F1	F1-87/88C	V6 turbo			f1-87-88c
+1988	Road	F90	Flat-12	390		f90
+1989	F1	640	V12	680		+f1-640
+1989	Race	F40 Competizione	V8	720		@f40lm
+1989	Race	F40 LM	V8	720		@f40lm
+1989	Road	348 tb	V8	300	>275	$308-to-f355
+1989	Road	348 ts	V8	300	>275	$308-to-f355
+1989	Road	Colani Ferrari Testa d'Oro	Flat-12		351	colani-ferrari-testa-d-oro
+1989	Road	Mondial t	V8	300	255	+mondial-t
+1989	Road	Mondial t Cabriolet	V8	300		mondial-t
+1989	Road	Mythos	Flat-12	381	290	mythos
+1990	F1	641	V12	685		+f1-641
+1991	F1	642	V12	735		+f1-642
+1991	F1	643	V12		332	643
+1991	Road	348 Zagato Elaborazione	V8			348-zagato-elaborazione
+1991	Road	512 TR	Flat-12	428	314	@512tr
+1992	F1	F92A	V12	750	330	+f92a
+1992	F1	F92AT	V12	750		+f92at
+1992	Road	348 Serie Speciale	V8			@rosso
+1992	Road	456 GT	V12	442	302	@456
+1993	F1	F93A	V12	700		+f93-a
+1993	Race	348 Challenge	V8	300		+348-challenge
+1993	Race	348 CSAI-GT	V8			@rosso
+1993	Race	F40 CSAI-GT	V8			@rosso
+1993	Race	F40 GT	V8			@rosso
+1993	Road	348 GT Competizione	V8			@rosso
+1993	Road	348 GTB	V8	320	>280	$308-to-f355
+1993	Road	348 GTS	V8	320	>280	$308-to-f355
+1993	Road	348 Spider	V8	320	>280	$308-to-f355
+1993	Road	512 TR Speciale	Flat-12			@rosso
+1993	Road	FZ93	Flat-12			fz93
+1994	F1	412 T1	V12			412-t1
+1994	F1	412 T1B	V12			@made
+1994	Race	333 SP	V12		368	333-sp
+1994	Race	348 GT Competizione LM	V8	320	280	348-gt-competizione-lm
+1994	Road	F355 Berlinetta	V8	380	295	$308-to-f355
+1994	Road	F355 GTS	V8	380	295	$308-to-f355
+1994	Road	F512 M	Flat-12	440	315	@flat12
+1995	F1	412 T2	V12		340	412-t2
+1995	Race	333 SP Evoluzione	V12			@rosso
+1995	Race	F40 GTE	V8			@rosso
+1995	Race	F355 Challenge	V8	380		+f355-challenge
+1995	Road	F50	V12	520	325	$288-gto-to-laferrari
+1995	Road	F355 Spider	V8	380	295	$308-to-f355
+1995	Road	FX	Flat-12			fx
+1996	F1	F310	V10			f310
+1996	Race	F50 GT	V12	750	376	$288-gto-to-laferrari
+1996	Road	456 GT Venice	V12			456-gt-venice
+1996	Road	456 GTA	V12	442		@456
+1996	Road	550 Maranello	V12	485	320	550
+1996	Road	F50 Bolide	V12			f50-bolide
+1997	F1	F310B	V10			f310b
+1997	Road	355 F1 Berlinetta	V8	380		$308-to-f355
+1997	Road	355 F1 GTS	V8	380		$308-to-f355
+1997	Road	355 F1 Spider	V8	380		$308-to-f355
+1998	F1	F300	V10		340	f300
+1998	Road	456M GT	V12	442		@456
+1998	Road	456M GTA	V12	442		@456
+1999	F1	F399	V10	750	355	+f399
+1999	Road	360 Modena	V8	400	>295	$360-to-296
+1999	Road	360 Modena F1	V8	400		@made
+1999	Road	F355 Spider Serie Fiorano	V8			@made
+2000	F1	F1-2000	V10		350	f1-2000
+2000	Race	360 Modena Challenge	V8	416		360-modena-challenge
+2000	Road	360 Barchetta	V8			@rosso
+2000	Road	360 Spider	V8	400	>290	$360-to-296
+2000	Road	360 Spider F1	V8	400		@made
+2000	Road	550 Barchetta Pininfarina	V12	485	300	550-barchetta-pininfarina
+2000	Road	550 Maranello WSR	V12			@made
+2000	Road	Rossa	V12			rossa
+2001	F1	F2001	V10			f2001
+2001	Race	360 Modena GT	V8			360-modena-gt
+2001	Race	360 N-GT Michelotto	V8			@rosso
+2001	Race	550 GTS	V12			550-gts
+2002	F1	F2001B	V10			@rosso
+2002	F1	F2002	V10			f2002
+2002	Road	575M Maranello	V12	515	325	$v12-two-seaters
+2002	Road	575M Maranello F1	V12	515		@made
+2002	Road	Enzo	V12	660	>350	$288-gto-to-laferrari
+2003	F1	F2002B	V10			@rosso
+2003	F1	F2003-GA	V10			f2003-ga
+2003	Race	360 Challenge SGS	V8			@rosso
+2003	Race	550 GTC	V12			@rosso
+2003	Race	575M Maranello GTC	V12	608		575m-maranello-gtc
+2003	Road	360 Challenge Stradale	V8	425	300	$360-to-296
+2004	F1	F2004	V10	865	345	@f2004
+2004	Race	360 Modena GTC	V8	479	320	360-modena-gtc
+2004	Road	612 Scaglietti	V12	540	320	612-scaglietti
+2004	Road	612 Scaglietti F1	V12	540		@made
+2004	Road	F430	V8	490	>315	$360-to-296
+2005	F1	F2004M	V10			f2004
+2005	F1	F2005	V10			f2005
+2005	Race	575 GTC Evoluzione	V12			@rosso
+2005	Race	FXX	V12	800		fxx
+2005	Road	Ascari				ascari
+2005	Road	F430 Spider	V8	490	312	f430-spider
+2005	Road	GG50	V12			gg50
+2005	Road	Superamerica	V12	540	320	superamerica
+2006	F1	248 F1	V8			248-f1
+2006	Race	F430 Challenge	V8	490		f430-challenge
+2006	Race	F430 GTC	V8	445		f430-gtc
+2006	Road	575 GTZ Zagato	V12			575-gtz-zagato
+2006	Road	599 GTB Fiorano	V12	620	>330	$v12-two-seaters
+2006	Road	612 Kappa	V12			612-kappa
+2006	Road	P4/5 by Pininfarina	V12		362	p4-5-by-pininfarina
+2007	F1	F2007	V8			f2007
+2007	Race	F430 GT3	V8			f430-gt3
+2007	Race	FXX Evoluzione	V12	860		fxx-evoluzione
+2007	Road	430 Scuderia	V8	510	320	430-scuderia
+2007	Road	599 GTZ Nibbio Zagato	V12			599-gtz-nibbio-zagato
+2007	Road	612 Sessanta	V12	540	320	+612-sessanta
+2007	Road	Millechili				@millechili
+2008	F1	F2008	V8			f2008
+2008	Road	California	V8	460	310	california
+2008	Road	F430 Spider Bio Fuel	V8			@made
+2008	Road	Scuderia Spider 16M	V8	510	315	scuderia-spider-16m
+2008	Road	SP1	V8			sp1
+2009	F1	F60	V8			f60
+2009	Race	599XX	V12	730		599xx
+2009	Race	F430 Scuderia GT3	V8			f430-scuderia-gt3
+2009	Road	458 Italia	V8	570	>325	$360-to-296
+2009	Road	550 GTZ Barchetta	V12			550-gtz-barchetta
+2009	Road	599 GTB Fiorano China Limited Edition	V12			@made
+2009	Road	P540 Superfast Aperta	V12			p540-superfast-aperta
+2010	F1	F10	V8			f10
+2010	Road	599 GTO	V12	670	>335	$v12-two-seaters
+2010	Road	SA Aperta	V12	670	325	sa-aperta
+2011	F1	150° Italia	V8			150-italia
+2011	Race	458 Challenge	V8	570		+458-challenge
+2011	Race	458 Italia GT2	V8			458-italia-gt2
+2011	Race	458 Italia GT3	V8	558		458-italia-gt3
+2011	Race	599XX Evoluzione	V12	740		599xx-evoluzione
+2011	Road	458 Spider	V8	570	320	458-spider
+2011	Road	599 GTB 60F1	V12			@made
+2011	Road	FF	V12	660	335	ff
+2011	Road	Superamerica 45	V12			superamerica-45
+2012	F1	F2012	V8			f2012
+2012	Race	458 Italia Grand-Am	V8	507		458-italia-grand-am
+2012	Road	458 Italia China Edition	V8			@made
+2012	Road	California 30	V8	490	312	+california-30
+2012	Road	F12berlinetta	V12	740	340	$v12-two-seaters
+2012	Road	SP12 EC	V8			sp12-ec
+2013	F1	F138	V8			f138
+2013	Race	458 Challenge Evo	V8			458-challenge-evo
+2013	Road	458 Speciale	V8	605	>325	$360-to-296
+2013	Road	LaFerrari	V12 hybrid	963	>350	$288-gto-to-laferrari
+2013	Road	Pininfarina Sergio	V8	570	320	pininfarina-sergio
+2013	Road	SP FFX	V12			sp-ffx
+2013	Road	SP30 Arya	V12			sp30-arya
+2014	F1	F14 T	V6 hybrid			f14-t
+2014	Road	458 Speciale A	V8	605	320	458-speciale-a
+2014	Road	California T	V8	560	316	@calt
+2014	Road	F12 TRS	V12			f12-trs
+2014	Road	F60 America	V12			f60-america
+2014	Road	SP America	V12			sp-america
+2015	F1	SF15-T	V6 hybrid			sf15-t
+2015	Race	FXX-K	V12 hybrid	1050		fxx-k
+2015	Road	488 GTB	V8	670	330	$360-to-296
+2015	Road	488 Spider	V8	670	>325	$360-to-296
+2015	Road	F12berlinetta SG50	V12			@made
+2015	Road	F12tdf	V12	780	>340	$v12-two-seaters
+2015	Road	Touring Berlinetta Lusso	V12			touring-berlinetta-lusso
+2016	F1	SF16-H	V6 hybrid			sf16-h
+2016	Race	488 GT3	V8			488-gt3
+2016	Race	488 GTE	V8			488-gte
+2016	Road	458 MM Speciale	V8			458-mm-speciale
+2016	Road	GTC4Lusso	V12	690	335	gtc4lusso
+2016	Road	J50	V8	690	325	+j50
+2016	Road	LaFerrari Aperta	V12 hybrid	963	>350	$288-gto-to-laferrari
+2016	Road	SP275 RW Competizione	V12	780		sp275-rw-competizione
+2017	F1	SF70H	V6 hybrid			sf70h
+2017	Race	488 Challenge	V8	670		@488ch
+2017	Race	FXX-K Evo	V12 hybrid	1050		fxx-k-evo
+2017	Road	812 Superfast	V12	800	>340	$v12-two-seaters
+2017	Road	GScinquanta	V12			gscinquanta
+2017	Road	GTC4Lusso T	V8	610	320	gtc4lusso-t
+2017	Road	Portofino	V8	600	320	portofino
+2018	F1	SF71H	V6 hybrid			sf71h
+2018	Road	488 Pista	V8	720	>340	$360-to-296
+2018	Road	488 Pista Piloti Ferrari	V8			@made
+2018	Road	488 Pista Spider	V8	720	340	488-pista-spider
+2018	Road	Monza SP1	V12	810	>300	monza-sp
+2018	Road	Monza SP2	V12	810	>300	monza-sp
+2018	Road	SP3JC	V12			sp3jc
+2018	Road	SP38 Deborah	V8			sp38-deborah
+2019	F1	SF90	V6 hybrid			sf90
+2019	Race	P80/C	V8			p80-c
+2019	Road	812 GTS	V12	800	340	$v12-two-seaters
+2019	Road	F8 Spider	V8	720	340	f8-spider
+2019	Road	F8 Tributo	V8	720	340	$360-to-296
+2019	Road	Roma	V8	620	320	roma
+2019	Road	SF90 Stradale	V8 hybrid	1000	340	sf90-stradale
+2020	F1	SF1000	V6 hybrid			sf1000
+2020	Race	488 Challenge Evo	V8			488-challenge-evo
+2020	Race	488 GT Modificata	V8	700		@488gt
+2020	Race	488 GT3 Evo	V8			@made
+2020	Road	Omologata	V12			omologata
+2020	Road	Portofino M	V8	620	320	portofino-m
+2020	Road	SF90 Spider	V8 hybrid	1000	340	sf90-spider
+2021	F1	SF21	V6 hybrid			sf21
+2021	Road	296 GTB	V6 hybrid	830	>330	$360-to-296
+2021	Road	812 Competizione	V12	830	>340	$v12-two-seaters
+2021	Road	812 Competizione A	V12	830		812-competizione-a
+2021	Road	BR20	V12			br20
+2021	Road	Daytona SP3	V12	840	340	daytona-sp3
+2022	F1	F1-75	V6 hybrid			f1-75
+2022	Road	296 GTS	V6 hybrid	830	>330	$360-to-296
+2022	Road	Purosangue	V12	725	>310	purosangue
+2022	Road	SP48 Unica	V8			sp48-unica
+2022	Road	SP51	V12			sp51
+2023	F1	SF-23	V6 hybrid			sf-23
+2023	Race	296 Challenge	V6	700		296-challenge
+2023	Race	296 GT3	V6	600		296-gt3
+2023	Race	499P	V6 hybrid	680		@499p
+2023	Race	499P Modificata	V6 hybrid	870		@499pm
+2023	Race	KC23	V8			kc23
+2023	Road	Roma Spider	V8	620	320	roma-spider
+2023	Road	SF90 XX Spider	V8 hybrid	1030	320	@sf90xx
+2023	Road	SF90 XX Stradale	V8 hybrid	1030	320	sf90-xx-stradale
+2023	Road	SP-8	V8			sp-8
+2024	F1	SF-24	V6 hybrid			sf-24
+2024	Road	12Cilindri	V12	830	>340	$v12-two-seaters
+2024	Road	12Cilindri Spider	V12	830	>340	$v12-two-seaters
+2024	Road	F80	V6 hybrid	1200	350	f80
+2025	F1	SF-25	V6 hybrid			sf-25
+2025	Race	296 GT3 Evo	V6	600		@296evo
+2025	Road	296 Speciale	V6 hybrid	880	>330	@296s
+2025	Road	296 Speciale A	V6 hybrid	880	>330	@296sa
+2025	Road	849 Testarossa	V8 hybrid	1050	>330	849-testarossa
+2025	Road	849 Testarossa Spider	V8 hybrid	1050	>330	@849spider
+2025	Road	Amalfi	V8	640	320	amalfi
+2025	Road	SC40	V6 hybrid			sc40
+2026	F1	SF-26	V6 hybrid			sf-26
+2026	Race	296 Challenge Evo	V6	700		@challenge
+2026	Race	296 GT Modificata	V6	730		296-gt-modificata
+2026	Road	12Cilindri Manuale	V12	830	340	+12cilindri-manuale
+2026	Road	296 Challenge Stradale	V6	670	300	+296-challenge-stradale
+2026	Road	Amalfi Spider	V8	640	320	amalfi-spider
+2026	Road	CZ26	V8			cz26
+2026	Road	HC25	V8			hc25
+2026	Road	Luce	Electric	1050	310	@luce

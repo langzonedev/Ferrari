@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.hdr binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+build/** linguist-generated=true
+sw.js linguist-generated=true
+public/catalogue.json linguist-generated=true

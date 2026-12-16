@@ -1,0 +1,83 @@
+.traces,
+#details,
+.scrub,
+#sectors div,
+#readout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.traces select,
+#details div {
+  flex: 1;
+  min-width: 0;
+}
+.traces select:first-child {
+  border-color: #ff5450;
+}
+.traces select:nth-child(2) {
+  border-color: #71d1ff;
+}
+#details {
+  margin: 16px 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--dim);
+}
+#details strong {
+  font-size: 20px;
+}
+#details div:first-child strong,
+#sectors b:nth-child(2),
+#readout b:nth-child(2) {
+  color: #ff6964;
+}
+#details div:nth-child(2) strong,
+#sectors b:nth-child(3),
+#readout b:nth-child(3) {
+  color: #71d1ff;
+}
+#chart svg {
+  display: block;
+  width: 100%;
+  cursor: crosshair;
+}
+.scrub {
+  font-size: 12px;
+  color: #bbb;
+}
+.scrub input {
+  flex: 1;
+  min-width: 60px;
+  accent-color: #fff;
+  cursor: pointer;
+}
+#sectors,
+#readout {
+  font-variant-numeric: tabular-nums;
+}
+#sectors {
+  margin: 10px 0;
+}
+#sectors div,
+#readout {
+  padding: 12px 0;
+}
+#sectors div {
+  border-top: 1px solid var(--line);
+}
+#sectors b,
+#readout b {
+  flex: 1;
+  text-align: right;
+}
+@media (max-width: 600px) {
+  .traces {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #details {
+    font-size: 11px;
+  }
+}

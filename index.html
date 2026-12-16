@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="description" content="Choose a Ferrari, tune your setup and run timed laps on a private Italian test circuit.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./public/icon.svg">
+  <link rel="apple-touch-icon" href="./public/apple.png">
+  <link rel="preload" href="./public/portraits/f40.webp" as="image">
+  <link rel="stylesheet" href="./build/main.css">
+  <title>Prova · Ferrari Test Drive</title>
+</head>
+<body>
+  <main id="garage">
+    <div id="portrait"></div>
+    <div class="shade"></div>
+    <header>
+      <div class="brand"><svg viewBox="0 0 66 40" aria-hidden="true"><path fill="currentColor" d="M17 1H29L12 39H0Zm18 0H47L30 39H18Zm18 0H65L48 39H36Z"/></svg>PROVA</div>
+      <nav aria-label="Main">
+        <button id="home" class="active">Garage</button>
+        <button id="archive">Catalogue</button>
+        <button id="board">Lap board</button>
+      </nav>
+      <div class="tools">
+        <button id="sound" aria-label="Mute sound" title="Mute sound"></button>
+        <button id="keys" title="Controls" aria-label="Controls"><i data-lucide="gamepad-2"></i><span>Controls</span></button>
+        <button id="settings" aria-label="Settings" title="Settings"><i data-lucide="settings"></i></button>
+      </div>
+    </header>
+    <section id="spec" aria-live="polite">
+      <div class="kicker"><b class="tricolore"></b>Ferrari <span>/</span> <span id="year"></span></div>
+      <h1 id="model"></h1>
+      <div id="engine"></div>
+      <div class="figures">
+        <div>Power <strong id="power"></strong></div>
+        <div>Top speed <strong id="speed"></strong></div>
+        <div>Dry weight <strong id="weight"></strong></div>
+      </div>
+      <div class="actions">
+        <button class="primary" id="drive">Test drive <i data-lucide="arrow-right"></i></button>
+        <button id="setup" class="secondary"><i data-lucide="sliders-horizontal"></i> Setup</button>
+      </div>
+    </section>
+    <button id="inspect" class="look"><i data-lucide="rotate-3d"></i> 3D view</button>
+    <section id="collection" aria-label="Select car">
+      <div id="lineup"></div>
+    </section>
+  </main>
+  <section id="viewer" hidden>
+    <button class="secondary" id="back"><i data-lucide="arrow-left"></i> Garage</button>
+    <div id="showName"></div>
+    <div class="palette"><div id="colours"></div><div id="colourName"></div></div>
+    <div class="look"><i data-lucide="move-horizontal"></i> Drag to rotate</div>
+    <button class="primary" id="fromView">Test drive <i data-lucide="arrow-right"></i></button>
+  </section>
+  <canvas id="scene" hidden aria-label="3D view"></canvas>
+  <section id="cockpit" hidden>
+    <div class="timing">
+      <div><small id="lap">Lap 01</small> <b id="time">0:00.000</b></div>
+      <div><small>Best</small> <span id="best">–:––.–––</span></div>
+      <div id="delta"></div>
+    </div>
+    <div id="map"></div>
+    <button id="pause" class="icon" aria-label="Pause"><i data-lucide="pause"></i></button>
+    <div id="rev">
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="88" stroke="#ffffff44" stroke-width="7" pathLength="100" stroke-dasharray="74 26" />
+        <circle cx="100" cy="100" r="88" stroke="#f23632" stroke-width="7" pathLength="100" stroke-dasharray="0 63 11 26" />
+        <circle id="needle" cx="100" cy="100" r="88" stroke="#fff" stroke-width="7" pathLength="100" />
+        <circle cx="100" cy="100" r="76" stroke="#fff9" stroke-width="4" pathLength="100" stroke-dasharray=".28 3.405" stroke-dashoffset="0" />
+      </svg>
+      <div id="gear"></div><b id="velocity">0</b><small>km/h</small><div id="rpm"></div>
+    </div>
+    <div id="banner" role="status"></div>
+    <div id="brief">
+      <strong>Pista di Modena</strong>
+      <div>3.00 km &nbsp; / &nbsp; Timed laps</div>
+      <div id="tips"></div>
+    </div>
+    <div id="pads">
+      <button data-key="KeyA" aria-label="Steer left"><i data-lucide="chevron-left"></i></button>
+      <button data-key="KeyD" aria-label="Steer right"><i data-lucide="chevron-right"></i></button>
+      <button data-key="KeyQ" class="shift" aria-label="Downshift">−</button>
+      <button data-key="KeyE" class="shift" aria-label="Upshift">+</button>
+      <button data-key="KeyS">Brake</button>
+      <button data-key="KeyW">Gas</button>
+    </div>
+  </section>
+  <dialog id="dialog" aria-labelledby="heading">
+    <div class="dialogHead"><h2 id="heading"></h2><button aria-label="Close" id="close" class="icon"><i data-lucide="x"></i></button></div>
+    <div id="content"></div>
+  </dialog>
+  <div id="loading" hidden><div class="brand">PROVA</div><div id="loadText">Preparing the circuit…</div></div>
+  <script type="module" src="./build/main.js"></script>
+</body>
+</html>
